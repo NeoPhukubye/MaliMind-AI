@@ -102,7 +102,7 @@ export default function Premium() {
           </div>
 
           <div className="border-2 border-primary-500 rounded-2xl p-6 relative">
-            <span className="absolute -top-3 left-4 bg-accent-500 text-white text-xs font-medium px-3 py-0.5 rounded-full">
+            <span className="absolute -top-3 left-4 bg-accent-500 text-gray-900 text-xs font-medium px-3 py-0.5 rounded-full">
               {t('premium.recommended')}
             </span>
             <div className="flex items-center gap-2 mb-4">
