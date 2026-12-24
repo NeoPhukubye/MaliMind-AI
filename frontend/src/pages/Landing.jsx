@@ -42,7 +42,7 @@ export default function Landing() {
   return (
     <div className="min-h-screen bg-gradient-to-br from-primary-900 via-primary-800 to-primary-700">
       {/* Nav */}
-      <nav className="flex items-center justify-between px-6 py-4 max-w-7xl mx-auto">
+      <nav className="flex flex-wrap items-center justify-between gap-x-4 gap-y-3 px-6 py-4 max-w-7xl mx-auto">
         <h1 className="text-2xl font-bold text-white flex items-center gap-2">
           <div className="w-8 h-8 bg-accent-500 rounded-lg flex items-center justify-center">
             <TrendingUp className="w-5 h-5 text-white" />
@@ -52,11 +52,11 @@ export default function Landing() {
         <div className="flex items-center gap-4">
           <LanguageSelector />
           {isAuthenticated ? (
-            <Link to="/app" className="bg-accent-500 text-white px-5 py-2 rounded-lg font-medium hover:bg-accent-600 transition flex items-center gap-2">
+            <Link to="/app" className="bg-accent-500 text-gray-900 px-5 py-2 rounded-lg font-medium hover:bg-accent-600 transition flex items-center gap-2">
               {t('common.goToDashboard')} <ArrowRight className="w-4 h-4" />
             </Link>
           ) : (
-            <button onClick={login} className="bg-accent-500 text-white px-5 py-2 rounded-lg font-medium hover:bg-accent-600 transition">
+            <button onClick={login} className="bg-accent-500 text-gray-900 px-5 py-2 rounded-lg font-medium hover:bg-accent-600 transition">
               {t('common.getStarted')}
             </button>
           )}
@@ -82,7 +82,7 @@ export default function Landing() {
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <button
               onClick={login}
-              className="bg-accent-500 text-white px-8 py-4 rounded-xl text-lg font-semibold hover:bg-accent-600 transition shadow-lg shadow-accent-500/30 flex items-center justify-center gap-2"
+              className="bg-accent-500 text-gray-900 px-8 py-4 rounded-xl text-lg font-semibold hover:bg-accent-600 transition shadow-lg shadow-accent-500/30 flex items-center justify-center gap-2"
             >
               {t('common.startFree')} <ArrowRight className="w-5 h-5" />
             </button>
@@ -125,7 +125,7 @@ export default function Landing() {
               { step: '3', title: t('landing.steps.step3Title'), desc: t('landing.steps.step3Desc') },
             ].map((item) => (
               <div key={item.step} className="relative">
-                <div className="w-12 h-12 bg-accent-500 rounded-full flex items-center justify-center text-white font-bold text-xl mx-auto mb-4">
+                <div className="w-12 h-12 bg-accent-500 rounded-full flex items-center justify-center text-gray-900 font-bold text-xl mx-auto mb-4">
                   {item.step}
                 </div>
                 <h4 className="text-white font-semibold text-lg mb-2">{item.title}</h4>
