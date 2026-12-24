@@ -125,7 +125,7 @@ export default function Paywall({ onClose, onSuccess }) {
                       }`}
                     >
                       {details.badge && (
-                        <span className="absolute -top-3 left-4 bg-accent-500 text-white text-xs font-medium px-2 py-0.5 rounded-full">
+                        <span className="absolute -top-3 left-4 bg-accent-500 text-gray-900 text-xs font-medium px-2 py-0.5 rounded-full">
                           {details.badge}
                         </span>
                       )}
